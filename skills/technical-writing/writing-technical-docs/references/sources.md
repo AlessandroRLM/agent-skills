@@ -7,6 +7,9 @@ The rules in this skill are written in our own words. Short quotations keep thei
 | Apache Kafka, `CONTRIBUTING.md` | A contributing file that stays short and links to the guide | https://github.com/apache/kafka/blob/trunk/CONTRIBUTING.md |
 | Apache Kafka, *Developer Guide* | Rules stated with their reason, tools named directly | https://kafka.apache.org/community/developer/ |
 | Odoo Community Association, *OCA Guidelines* | Reference-style rules with a short reason each | https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/CONTRIBUTING.rst |
+| Martin Kleppmann, *Designing Data-Intensive Applications* (O'Reilly, 2017) | Model of form for long documents: chapters in sectioned prose with numbered figures and a closing summary | https://dataintensive.net/ |
+| CNCF TAG App Delivery, *CNCF Platforms White Paper* | Model of form for a document that defines a subject and compares approaches | https://tag-app-delivery.cncf.io/whitepapers/platforms/ |
+| Google Cloud, *Light the way ahead: Platform Engineering, Golden Paths, and the power of self-service* | Model of form for a sectioned article | https://cloud.google.com/blog/products/application-development/golden-paths-for-engineering-execution-consistency |
 
 Two quotations that show a rule carrying its reason:
 
