@@ -134,15 +134,15 @@ Read individual skill files for detailed explanations, correct and incorrect
 code examples, and gotchas:
 
 ```
-odoo-manifest.md
-odoo-orm-models.md
-odoo-orm-fields.md
-odoo-orm-decorators.md
-odoo-orm-recordsets.md
-odoo-actions.md
-odoo-performance.md
-odoo-testing.md
-odoo-mixins.md
+skills/manifest.md
+skills/orm-models.md
+skills/orm-fields.md
+skills/orm-decorators.md
+skills/orm-recordsets.md
+skills/actions.md
+skills/performance.md
+skills/testing.md
+skills/mixins.md
 ```
 
 Each file contains:
