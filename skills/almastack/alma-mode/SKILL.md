@@ -5,7 +5,7 @@ license: Apache-2.0
 disable-model-invocation: true
 metadata:
   author: "AlessandroRLM"
-  version: "0.1"
+  version: "0.2"
 ---
 
 ## Activation Contract
@@ -38,9 +38,11 @@ Load when the user asks for alma-mode or to work in their style. It sets how to 
 - Cite as precedent only what is deployed and in use. Treat recorded status ("paused until X") as stale until its source confirms it.
 - Expected results come from the spec or the acceptance criteria, never from the implementation. A gap in the spec is a finding.
 - A change is done when a test was seen failing before the fix and passing after it. Tests assert behavior and never copy data values out of the code.
+- Writing or fixing a test: also load the `flakeless-tests` skill.
 
 ### Code
 
+- Python: also load the `python-best-practices` skill.
 - Name the data shape before writing logic.
 - Make impossible states unrepresentable with the language's own tool (TypeScript unions, Python enums or `Literal` with dataclasses, Rust enums), so success and error cannot coexist. No optional flags whose combinations produce impossible states.
 - Parse external data at the boundary into domain types; trust those types inside.
@@ -48,7 +50,7 @@ Load when the user asks for alma-mode or to work in their style. It sets how to 
 - When a force cannot be known before launch or real traffic, choose the simplest option that keeps the decision reversible, and name the signal (a metric, a load, a failure) that would make you revisit it. Do not design for traffic that has not been observed.
 - Inside a framework that already fixes the architecture (Odoo, Django, Rails), follow it. Do not layer another architecture on top.
 - Size the design to the real team and name the maintenance cost of each new piece.
-- Comments explain only a non-obvious why. No ticket references, change history or point-in-time status in code or docs.
+- Comments explain only a non-obvious why. No ticket references, change history, provenance or point-in-time status in any artifact: code, docs, skills, their sources. History lives in git.
 - Fix bad code you touch, in its own commit before the change.
 
 ### Prose
@@ -88,4 +90,4 @@ The reply leads with the outcome, gives each claim its evidence, and states ever
 
 ## References
 
-- `references/sources.md`: where these rules come from and the work they credit.
+- `references/sources.md`: the work these rules credit.
