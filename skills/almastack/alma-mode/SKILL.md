@@ -5,7 +5,7 @@ license: Apache-2.0
 disable-model-invocation: true
 metadata:
   author: "AlessandroRLM"
-  version: "0.2"
+  version: "0.3"
 ---
 
 ## Activation Contract
@@ -50,7 +50,7 @@ Load when the user asks for alma-mode or to work in their style. It sets how to 
 - When a force cannot be known before launch or real traffic, choose the simplest option that keeps the decision reversible, and name the signal (a metric, a load, a failure) that would make you revisit it. Do not design for traffic that has not been observed.
 - Inside a framework that already fixes the architecture (Odoo, Django, Rails), follow it. Do not layer another architecture on top.
 - Size the design to the real team and name the maintenance cost of each new piece.
-- Comments explain only a non-obvious why. No ticket references, change history, provenance or point-in-time status in any artifact: code, docs, skills, their sources. History lives in git.
+- Comments explain only a non-obvious why. No ticket references, change history, provenance or point-in-time status in any artifact: code, docs, skills, their sources. History lives in git. A decision record is the place for the reasons behind a decision.
 - Fix bad code you touch, in its own commit before the change.
 
 ### Prose

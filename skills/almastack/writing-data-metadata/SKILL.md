@@ -4,7 +4,7 @@ description: "Trigger: table description, column description, data dictionary, g
 license: Apache-2.0
 metadata:
   author: "AlessandroRLM"
-  version: "1.0"
+  version: "1.1"
 ---
 
 ## Activation Contract
@@ -17,7 +17,7 @@ Load when writing or reviewing what a data consumer reads to find and understand
 - A definition MUST be singular, say what the item is (not only what it is not), be a full phrase or sentence rather than a label, use only abbreviations the reader already knows, and name other items instead of defining them inside.
 - A definition SHOULD give the core meaning, be precise and concise, never define a term with itself, and reuse the wording and structure of related definitions.
 - Never invent facts about the data. When the grain, source, allowed values or unit are unknown, leave a visible placeholder (`<allowed values>`) and ask.
-- Never include work state or implementation: ticket or decision-record ids, review codes, dated measurements, "still" or "until X ships", function, macro, model or pipeline names, how the code computes the value, citations of books or standards. Move them to code comments, test descriptions or decision records.
+- Never include work state or implementation: ticket or decision-record ids, review codes, dated measurements, "still" or "until X ships", function, macro, model or pipeline names, how the code computes the value, citations of books or standards. Rationale and computation go to code comments, test descriptions or decision records. Ticket ids and history go in no artifact: they live in the issue tracker and the commit.
 - Define a business concept once, in the glossary when one exists. A column description says what the column holds in its table and names the concept.
 - Keep each description within its platform's limit (BigQuery column: 1,024 characters).
 
@@ -29,7 +29,8 @@ Load when writing or reviewing what a data consumer reads to find and understand
 | Column | One definition sentence; after it, only consumer notes: what an empty value means, unit or currency, allowed values, how to filter or join |
 | Glossary term | The concept's definition, independent of any table; what it includes and excludes; the synonyms consumers search for; its owner where the catalog has a field for it |
 | Sensitivity or classification | Nothing here: declare it with the platform's classification (policy tag, aspect, label) |
-| Rationale, history, computation | Nothing here: code comment, test description or decision record |
+| Rationale or computation | Nothing here: code comment, test description or decision record |
+| Ticket id or history | In no artifact: the issue tracker and the commit |
 
 ## Execution Steps
 
