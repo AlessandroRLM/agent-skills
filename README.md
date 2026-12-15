@@ -30,22 +30,20 @@ npx skills add AlessandroRLM/agent-skills --skill odoo-17.0 -a claude-code
 
 ```
 skills/
-├── data-governance/          ← category folder; skills install flat by name
-│   └── writing-data-metadata/
-│       ├── SKILL.md
-│       ├── references/       ← definition rules, fundamentals, examples
-│       └── evals/evals.json  ← test prompts with and without the skill
-├── almastack/
+├── almastack/                ← category folder; skills install flat by name
 │   ├── alma-mode/
 │   │   ├── SKILL.md
 │   │   └── references/       ← sources and credits (poteto's pstack, ub-mode)
 │   ├── flakeless-tests/
 │   │   ├── SKILL.md
 │   │   └── references/       ← sources and credits (Martin Fowler)
-│   └── python-best-practices/
-│       ├── SKILL.md
-│       └── references/       ← sources and credits (ArjanCodes examples)
-├── technical-writing/
+│   ├── python-best-practices/
+│   │   ├── SKILL.md
+│   │   └── references/       ← sources and credits (ArjanCodes examples)
+│   ├── writing-data-metadata/
+│   │   ├── SKILL.md
+│   │   ├── references/       ← definition rules, fundamentals, examples
+│   │   └── evals/evals.json  ← test prompts with and without the skill
 │   └── writing-technical-docs/
 │       ├── SKILL.md
 │       └── references/       ← long-document form, before and after examples, sources
