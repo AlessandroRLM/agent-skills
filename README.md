@@ -23,6 +23,8 @@ npx skills add AlessandroRLM/agent-skills --skill odoo-17.0 -a claude-code
 | `writing-data-metadata` | Data governance: write and review metadata (descriptions, glossary terms) a data consumer can use alone |
 | `writing-technical-docs` | Technical writing: the voice of docs people read (README, CONTRIBUTING, runbooks, wiki pages) and the form of long design and research documents, in plain, reasoned prose |
 | `alma-mode` | almastack: the author's working conventions (replies, autonomy, verification, architecture, types, turning repeated corrections into checks). Loads only on `/alma-mode` |
+| `python-best-practices` | Python best practices: strict types checked by ty or pyright, dictionary dispatch, docstrings on reusable code |
+| `flakeless-tests` | Deterministic tests in any language: isolation, no sleep, injected clock and randomness, remote services at the boundary |
 
 ## Skills Structure
 
@@ -34,9 +36,15 @@ skills/
 │       ├── references/       ← definition rules, fundamentals, examples
 │       └── evals/evals.json  ← test prompts with and without the skill
 ├── almastack/
-│   └── alma-mode/
+│   ├── alma-mode/
+│   │   ├── SKILL.md
+│   │   └── references/       ← sources and credits (poteto's pstack, ub-mode)
+│   ├── flakeless-tests/
+│   │   ├── SKILL.md
+│   │   └── references/       ← sources and credits (Martin Fowler)
+│   └── python-best-practices/
 │       ├── SKILL.md
-│       └── references/       ← sources and credits (poteto's pstack, ub-mode)
+│       └── references/       ← sources and credits (ArjanCodes examples)
 ├── technical-writing/
 │   └── writing-technical-docs/
 │       ├── SKILL.md
