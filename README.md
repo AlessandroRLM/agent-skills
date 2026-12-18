@@ -20,6 +20,7 @@ npx skills add AlessandroRLM/agent-skills --skill odoo-17.0 -a claude-code
 | Skill       | Description                                                                 |
 | ----------- | --------------------------------------------------------------------------- |
 | `odoo-17.0` | Full-stack Odoo 17.0 development — ORM, views, actions, testing, and mixins |
+| `odoo-19.0` | Odoo 19.0 module development — ORM, views, actions, security, tests, and porting from 17.0 |
 | `writing-data-metadata` | Data governance: write and review metadata (descriptions, glossary terms) a data consumer can use alone |
 | `writing-technical-docs` | Technical writing: the voice of docs people read (README, CONTRIBUTING, runbooks, wiki pages) and the form of long design and research documents, in plain, reasoned prose |
 | `alma-mode` | almastack: the author's working conventions (replies, autonomy, verification, architecture, types, turning repeated corrections into checks). Loads only on `/alma-mode` |
