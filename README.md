@@ -8,11 +8,14 @@ Custom agent skills for AI coding assistants. Install with the `npx skills` CLI.
 # Install all skills
 npx skills add AlessandroRLM/agent-skills
 
+# Install only the Odoo 19.0 skill
+npx skills add AlessandroRLM/agent-skills --skill odoo-19.0
+
 # Install only the Odoo 17.0 skill
 npx skills add AlessandroRLM/agent-skills --skill odoo-17.0
 
 # Install to a specific agent
-npx skills add AlessandroRLM/agent-skills --skill odoo-17.0 -a claude-code
+npx skills add AlessandroRLM/agent-skills --skill odoo-19.0 -a claude-code
 ```
 
 ## Available Skills
